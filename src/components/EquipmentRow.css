@@ -1,12 +1,23 @@
-/* สีของแถวตามสถานะ (ให้ไว้) ใช้ใน CP1 ด้วย className="row free" หรือ "row busy" */
 .row {
-  padding: 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-left: 4px solid;
+  border-bottom: 1px solid #ddd;
+  list-style: none;
 }
 
-.free {
-  background: #e8f9f0;
+.row.free {
+  border-left-color: #2e7d32;
 }
 
-.busy {
-  background: #fdefe3;
+.row.busy {
+  border-left-color: #c62828;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
 }
